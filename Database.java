@@ -26,6 +26,6 @@ listeBoosters.add(new Booster("BE-3", 12, 490, 25));
 listeMissions.add(new Mission("Orbite terrestre", false, 400, "Quelques heures", 1.0));
 listeMissions.add(new Mission("ISS", true, 400, "12h - quelques jours", 1.2));
 listeMissions.add(new Mission("Lune", true, 400000, "8-10 jours", 0.005));
-listeMissions.add(new Mission("Mars", true, 225000000L, "12-18 mois", 0.000015));
+listeMissions.add(new Mission("Mars", true, 225000000, "12-18 mois", 0.000015));
     }
 }
